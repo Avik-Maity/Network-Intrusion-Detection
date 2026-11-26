@@ -1,0 +1,24 @@
+
+# Python environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables and secrets
+.env
+.env.*
+
+# VS Code settings
+.vscode/
+
+# Temporary files
+*.log
+.DS_Store
+
+# Local prediction history
+prediction_history.json
